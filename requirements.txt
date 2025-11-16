@@ -1,0 +1,7 @@
+streamlit
+pandas
+vega_datasets
+statsmodels
+scipy
+matplotlib
+seaborn
